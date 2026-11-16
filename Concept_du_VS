@@ -1,0 +1,33 @@
+Vampire survivor 
+    - Hero
+        - Statistiques
+            - pv
+            - niveau 
+            - vitesse
+            - degât de base ?
+        - allié
+            - personnages ?
+            - machine ?
+            - pet ?
+            
+    - Ennemis
+        - Statistiques
+            - pv 
+            - attaque
+        - distance / mélée
+    
+    - Améliorations
+        - armes
+        - buffs (boost exp, etc.)
+        
+    - Customisation 
+        - skins
+        - map
+        
+    - Map
+        - heal
+        - exp
+        - caisse ?
+        - point d'intérêt ?
+        
+    
