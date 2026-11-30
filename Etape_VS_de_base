@@ -1,0 +1,5 @@
+1) Déplacement joueur et ennemis
+    -> 1 joueur capable de se déplacer
+    -> 1 ennemi qui suit le joueur
+    -> ennemi supprimé au contact du joueur
+    -> spawn aléatoire d'ennemis
