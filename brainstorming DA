@@ -1,7 +1,5 @@
-vetos : 
-    - abysse
-    - dinosaure
-    - decheterie
-    
-apocalypse
-gambling
+gambling : -> ouvertures tresors 
+
+dinosaure : -> ennemis et familiers
+abysse : -> map vu de côté
+théories du complot : -> easter eggs (terre plate, illuminatis, reptiliens, atlantides, etc.)
